@@ -14,18 +14,55 @@
 
 ## Table of Contents
 
+# Table of Contents
+
 1. [Project Overview](#project-overview)
 2. [My Role and Responsibilities](#my-role-and-responsibilities)
 3. [Business Analysis Skills and Tools](#business-analysis-skills-and-tools)
+
 4. [Portfolio Documentation](#portfolio-documentation)
    - [Phase 01 – Project Initiation](#phase-01--project-initiation-and-overview)
+     - [Document 01 – Project Overview](./Phase_01_Project_Overview/01_Project_Overview.pdf)
+
    - [Phase 02 – Business Discovery](#phase-02--business-discovery-and-stakeholder-analysis)
+     - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/02_Business_Discovery_and_Stakeholder_Analysis.pdf)
+     - [Document 03 – Stakeholder Register and RACI](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/03_Stakeholder_Register_and_RACI_Matrix.pdf)
+
    - [Phase 03 – Requirements Definition](#phase-03--requirements-definition)
+     - [Document 04 – BRD](./Phase_03_Requirements_Definition/04_Business_Requirements_Document.pdf)
+     - [Document 05 – FRD](./Phase_03_Requirements_Definition/05_Functional_Requirements_Document.pdf)
+
    - [Phase 04 – Process Modelling](#phase-04--process-modelling-and-agile-delivery)
+     - [Document 06 – Buyer Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/06_Buyer_Live_Auction_Process_Modelling.pdf)
+     - [Document 07 – Seller Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/07_Seller_Auction_Management_Process_Modelling.pdf)
+     - [Document 08 – Agile Delivery](./Phase_04_Process_Modelling_and_Agile_Delivery/08_Agile_Delivery_Approach.pdf)
+
    - [Phase 05 – Integration Analysis](#phase-05--api-and-third-party-integration-analysis)
+     - [Document 09 – Integration Requirements](./Phase_05_API_and_Third_Party_Integration/09_API_and_Third_Party_Integration_Requirements.pdf)
+
    - [Phase 06 – UAT](#phase-06--uat-planning-execution-and-release-readiness)
+     - [Document 10 – UAT Approach](./Phase_06_UAT_and_Release_Readiness/10_UAT_Approach_and_Strategy.pdf)
+     - [Document 11 – UAT Scope](./Phase_06_UAT_and_Release_Readiness/11_UAT_Scope_and_Objectives.pdf)
+     - [Document 12 – UAT Scenarios](./Phase_06_UAT_and_Release_Readiness/12_UAT_Scenarios_and_Business_Use_Cases.pdf)
+     - [Document 13 – UAT Test Cases](./Phase_06_UAT_and_Release_Readiness/13_UAT_Test_Cases.pdf)
+     - [Document 14 – RTM](./Phase_06_UAT_and_Release_Readiness/14_Requirements_Traceability_Matrix.pdf)
+     - [Document 15 – UAT Execution](./Phase_06_UAT_and_Release_Readiness/15_UAT_Execution_and_Test_Results.pdf)
+     - [Document 16 – Defect Register](./Phase_06_UAT_and_Release_Readiness/16_Defect_and_Issue_Management_Register.pdf)
+     - [Document 17 – Defect Lifecycle and Retesting](./Phase_06_UAT_and_Release_Readiness/17_Defect_Lifecycle_and_Retesting_Summary.pdf)
+     - [Document 18 – UAT Results and Feedback](./Phase_06_UAT_and_Release_Readiness/18_UAT_Results_and_Client_Feedback_Summary.pdf)
+     - [Document 19 – UAT Completion and Release Readiness](./Phase_06_UAT_and_Release_Readiness/19_UAT_Completion_and_Release_Readiness_Assessment.pdf)
+
    - [Phase 07 – BI and Reporting](#phase-07--business-intelligence-kpi-and-reporting-analysis)
+     - [Document 20 – BI, KPI and Reporting](./Phase_07_BI_KPI_and_Reporting/20_BI_KPI_Reporting_and_Stakeholder_Requirements.pdf)
+
+   - [Portfolio Index – Document 21](./Portfolio_Index/21_Portfolio_Index_and_Documentation_Repository_Guide.pdf)
+
 5. [Business Analysis Diagrams](#business-analysis-diagrams)
+   - [Buyer Process Models](./Business_Analysis_Diagrams/01_Buyer_Process_Models/)
+   - [Seller Process Models](./Business_Analysis_Diagrams/02_Seller_Process_Models/)
+   - [System Integration Diagrams](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/)
+   - [Other Business Analysis Diagrams](./Business_Analysis_Diagrams/04_Other_Business_Analysis_Diagrams/)
+
 6. [Project Outcomes and Learning](#project-outcomes-and-learning)
 7. [Portfolio Scope and Confidentiality](#portfolio-scope-and-confidentiality)
 
@@ -71,6 +108,28 @@ The portfolio is structured into seven phases, following the Business Analysis l
 ## Business Analysis Diagrams
 
 Visual documentation covering buyer and seller processes, system integration, business workflows and logical data movement.
+## Business Analysis Diagrams
+
+### 01 – Buyer Process Models
+
+- [Buyer Live Auction Swimlane Diagram](./Business_Analysis_Diagrams/01_Buyer_Process_Models/06_Qlout_Buyer_Live_Auction_Process_Final.drawio)
+
+### 02 – Seller Process Models
+
+- [Seller Auction Management Swimlane Diagram](./Business_Analysis_Diagrams/02_Seller_Process_Models/07_Qlout_Seller_Auction_Management_Process_Final.drawio)
+
+### 03 – System Integration Diagrams
+
+- [Conceptual Integration Landscape](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/Conceptual_Integration_Landscape.drawio)
+- [PhonePe Payment Flow](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/PhonePe_Payment_Flow.drawio)
+- [Shiprocket Shipping Flow](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/Shiprocket_Shipping_Flow.drawio)
+- [Amazon IVS Streaming Flow](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/Amazon_IVS_Streaming_Flow.drawio)
+
+### 04 – Other Business Analysis Diagrams
+
+- [Business Process Flow](./Business_Analysis_Diagrams/04_Other_Business_Analysis_Diagrams/Business_Process_Flow.drawio)
+- [System Workflow Diagram](./Business_Analysis_Diagrams/04_Other_Business_Analysis_Diagrams/System_Workflow_Diagram.drawio)
+- [Data Flow Diagram](./Business_Analysis_Diagrams/04_Other_Business_Analysis_Diagrams/Data_Flow_Diagram.drawio)
 
 ---
 
