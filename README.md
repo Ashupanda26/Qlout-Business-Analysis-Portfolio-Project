@@ -22,7 +22,7 @@
 
 4. [Portfolio Documentation](#portfolio-documentation)
    - [Phase 01 – Project Initiation](#phase-01--project-initiation-and-overview)
-     - [Document 01 – Project Overview](./Phase_01_Project_Overview/01_Project_Overview.pdf)
+     - [Document 01 – Project Overview]([./Phase_01_Project_Overview/01_Project_Overview.pdf](https://github.com/Ashupanda26/Qlout-Business-Analysis-Portfolio-Project/blob/8f239f7e98dcbf87455993365ee9b00f24970361/Phase_01_Project_Overview/Project_Overview.pdf))
 
    - [Phase 02 – Business Discovery](#phase-02--business-discovery-and-stakeholder-analysis)
      - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/02_Business_Discovery_and_Stakeholder_Analysis.pdf)
