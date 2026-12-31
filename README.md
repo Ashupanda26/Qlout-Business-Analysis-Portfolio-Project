@@ -1,4 +1,5 @@
- <div align="center">
+ 
+<div align="center">
 
 # Qlout.in – Business Analysis Portfolio
 
@@ -14,32 +15,24 @@
 
 ## Table of Contents
 
-# Table of Contents
-
 1. [Project Overview](#project-overview)
 2. [My Role and Responsibilities](#my-role-and-responsibilities)
 3. [Business Analysis Skills and Tools](#business-analysis-skills-and-tools)
-
 4. [Portfolio Documentation](#portfolio-documentation)
    - [Phase 01 – Project Initiation](#phase-01--project-initiation-and-overview)
-     - [Document 01 – Project Overview]([./Phase_01/01_Project_Overview.pdf](https://github.com/Ashupanda26/Qlout-Business-Analysis-Portfolio-Project/blob/8f239f7e98dcbf87455993365ee9b00f24970361/Phase_01_Project_Overview/Project_Overview.pdf))
-
+     - [Document 01 – Project Overview](./Phase_01_Project_Overview/Project_Overview.pdf)
    - [Phase 02 – Business Discovery](#phase-02--business-discovery-and-stakeholder-analysis)
      - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/02_Business_Discovery_and_Stakeholder_Analysis.pdf)
      - [Document 03 – Stakeholder Register and RACI](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/03_Stakeholder_Register_and_RACI_Matrix.pdf)
-
    - [Phase 03 – Requirements Definition](#phase-03--requirements-definition)
      - [Document 04 – BRD](./Phase_03_Requirements_Definition/04_Business_Requirements_Document.pdf)
      - [Document 05 – FRD](./Phase_03_Requirements_Definition/05_Functional_Requirements_Document.pdf)
-
    - [Phase 04 – Process Modelling](#phase-04--process-modelling-and-agile-delivery)
      - [Document 06 – Buyer Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/06_Buyer_Live_Auction_Process_Modelling.pdf)
      - [Document 07 – Seller Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/07_Seller_Auction_Management_Process_Modelling.pdf)
      - [Document 08 – Agile Delivery](./Phase_04_Process_Modelling_and_Agile_Delivery/08_Agile_Delivery_Approach.pdf)
-
    - [Phase 05 – Integration Analysis](#phase-05--api-and-third-party-integration-analysis)
      - [Document 09 – Integration Requirements](./Phase_05_API_and_Third_Party_Integration/09_API_and_Third_Party_Integration_Requirements.pdf)
-
    - [Phase 06 – UAT](#phase-06--uat-planning-execution-and-release-readiness)
      - [Document 10 – UAT Approach](./Phase_06_UAT_and_Release_Readiness/10_UAT_Approach_and_Strategy.pdf)
      - [Document 11 – UAT Scope](./Phase_06_UAT_and_Release_Readiness/11_UAT_Scope_and_Objectives.pdf)
@@ -51,10 +44,8 @@
      - [Document 17 – Defect Lifecycle and Retesting](./Phase_06_UAT_and_Release_Readiness/17_Defect_Lifecycle_and_Retesting_Summary.pdf)
      - [Document 18 – UAT Results and Feedback](./Phase_06_UAT_and_Release_Readiness/18_UAT_Results_and_Client_Feedback_Summary.pdf)
      - [Document 19 – UAT Completion and Release Readiness](./Phase_06_UAT_and_Release_Readiness/19_UAT_Completion_and_Release_Readiness_Assessment.pdf)
-
    - [Phase 07 – BI and Reporting](#phase-07--business-intelligence-kpi-and-reporting-analysis)
      - [Document 20 – BI, KPI and Reporting](./Phase_07_BI_KPI_and_Reporting/20_BI_KPI_Reporting_and_Stakeholder_Requirements.pdf)
-
    - [Portfolio Index – Document 21](./Portfolio_Index/21_Portfolio_Index_and_Documentation_Repository_Guide.pdf)
 
 5. [Business Analysis Diagrams](#business-analysis-diagrams)
@@ -97,18 +88,46 @@ As the primary client-facing Business Analyst, I translated stakeholder expectat
 
 ---
 
+## Business Analysis Skills and Tools
+
+**Business Analysis & Process Modelling**
+- Requirements Elicitation and Documentation
+- Stakeholder Management
+- BPMN 2.0 and Process Mapping
+- User Stories and Acceptance Criteria
+- Agile Delivery and UAT
+
+**API Documentation & Integration**
+- Swagger (OpenAPI)
+- REST API Documentation Review
+- Third-party Integration Analysis
+
+**Data & Reporting**
+- Power BI
+- SQL
+- Microsoft Excel
+
+**Tools**
+- Draw.io
+- Microsoft Visio
+- Microsoft Word
+- Microsoft Excel
+- Power BI
+- Swagger (OpenAPI)
+
+---
+
 ## Portfolio Documentation
 
 The portfolio is structured into seven phases, following the Business Analysis lifecycle.
 
-**Navigation:** Each phase below contains its corresponding numbered documents. Select a document title to open it.
+**Navigation:** Select any numbered document to open its PDF directly.
 
 ---
 
 ## Business Analysis Diagrams
 
 Visual documentation covering buyer and seller processes, system integration, business workflows and logical data movement.
-## Business Analysis Diagrams
 
 ### 01 – Buyer Process Models
 
