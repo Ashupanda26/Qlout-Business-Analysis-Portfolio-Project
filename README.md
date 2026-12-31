@@ -19,21 +19,21 @@
 2. [My Role and Responsibilities](#my-role-and-responsibilities)
 3. [Business Analysis Skills and Tools](#business-analysis-skills-and-tools)
 4. [Portfolio Documentation](#portfolio-documentation)
-   - [Phase 01 – Project Initiation](#phase-01--project-initiation-and-overview)
+   - Phase 01 – Project Initiation
      - [Document 01 – Project Overview](./Phase_01_Project_Overview/Project_Overview.pdf)
-   - [Phase 02 – Business Discovery](#phase-02--business-discovery-and-stakeholder-analysis)
+   - Phase 02 – Business Discovery
      - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/Business%20Discovery%20and%20Stakeholder%20Analysis.pdf)
      - [Document 03 – Stakeholder Register and RACI](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/Stakeholder%20Register%20and%20RACI%20Matrix.pdf)
-   - [Phase 03 – Requirements Definition](#phase-03--requirements-definition)
+   - Phase 03 – Requirements Definition
      - [Document 04 – BRD](./Phase_03_Requirements_Definition/Business%20Requirements%20Document%20(BRD).pdf)
      - [Document 05 – FRD](./Phase_03_Requirements_Definition/Functional%20Requirements%20Document%20(FRD).pdf)
    - Phase 04 – Process Modelling
      - [Document 06 – Buyer Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/Buyer%20Live%20Auction%20Process%20Modelling.pdf)
      - [Document 07 – Seller Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/Seller%20Auction%20Management%20Process%20Modelling.pdf)
      - [Document 08 – Agile Delivery](./Phase_04_Process_Modelling_and_Agile_Delivery/Agile%20Delivery%20Approach.pdf)
-   - [Phase 05 – Integration Analysis](#Phase_05_API_and_Third_Party_Integration)
+   - Phase 05 – Integration Analysis
      - [Document 09 – Integration Requirements](./Phase_05_API_and_Third_Party_Integration/API%20andThird%20Party%20Integration%20Requirements%20Document.pdf)
-   - [Phase 06 – UAT](#phase-06--uat-planning-execution-and-release-readiness)
+   - Phase 06 – UAT
      - [Document 10 – UAT Approach](./Phase_06_UAT_and_Release_Readiness/10_UAT_Approach_and_Strategy.pdf)
      - [Document 11 – UAT Scope](./Phase_06_UAT_and_Release_Readiness/11_UAT_Scope_and_Objectives.pdf)
      - [Document 12 – UAT Scenarios](./Phase_06_UAT_and_Release_Readiness/12_UAT_Scenarios_and_Business_Use_Cases.pdf)
@@ -44,11 +44,11 @@
      - [Document 17 – Defect Lifecycle and Retesting](./Phase_06_UAT_and_Release_Readiness/17_Defect_Lifecycle_and_Retesting_Summary.pdf)
      - [Document 18 – UAT Results and Feedback](./Phase_06_UAT_and_Release_Readiness/18_UAT_Results_and_Client_Feedback_Summary.pdf)
      - [Document 19 – UAT Completion and Release Readiness](./Phase_06_UAT_and_Release_Readiness/19_UAT_Completion_and_Release_Readiness_Assessment.pdf)
-   - [Phase 07 – BI and Reporting](#phase-07--business-intelligence-kpi-and-reporting-analysis)
+   - Phase 07 – BI and Reporting
      - [Document 20 – BI, KPI and Reporting](./Phase_07_BI_KPI_and_Reporting/20_BI_KPI_Reporting_and_Stakeholder_Requirements.pdf)
    - [Portfolio Index – Document 21](./Portfolio_Index/21_Portfolio_Index_and_Documentation_Repository_Guide.pdf)
 
-5. [Business Analysis Diagrams](#business-analysis-diagrams)
+5. Business Analysis Diagrams
    - [Buyer Process Models](./Business_Analysis_Diagrams/01_Buyer_Process_Models/)
    - [Seller Process Models](./Business_Analysis_Diagrams/02_Seller_Process_Models/)
    - [System Integration Diagrams](./Business_Analysis_Diagrams/03_System_Integration_Diagrams/)
