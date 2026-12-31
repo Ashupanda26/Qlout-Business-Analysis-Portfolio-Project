@@ -29,8 +29,8 @@
      - [Document 05 – FRD](./Phase_03_Requirements_Definition/Functional%20Requirements%20Document%20(FRD).pdf)
    - Phase 04 – Process Modelling
      - [Document 06 – Buyer Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/Buyer%20Live%20Auction%20Process%20Modelling.pdf)
-     - [Document 07 – Seller Process Modelling](./04_Process_Modelling_and_Agile_Delivery/Seller%20Auction%20Management%20Process%20Modelling.pdf)
-     - [Document 08 – Agile Delivery](./04_Process_Modelling_and_Agile_Delivery/Agile%20Delivery%20Approach.pdf)
+     - [Document 07 – Seller Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/Seller%20Auction%20Management%20Process%20Modelling.pdf)
+     - [Document 08 – Agile Delivery](./Phase_04_Process_Modelling_and_Agile_Delivery/Agile%20Delivery%20Approach.pdf)
    - [Phase 05 – Integration Analysis](#Phase_05_API_and_Third_Party_Integration)
      - [Document 09 – Integration Requirements](./Phase_05_API_and_Third_Party_Integration/API%20andThird%20Party%20Integration%20Requirements%20Document.pdf)
    - [Phase 06 – UAT](#phase-06--uat-planning-execution-and-release-readiness)
