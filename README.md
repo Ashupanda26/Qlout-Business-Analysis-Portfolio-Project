@@ -22,7 +22,7 @@
    - [Phase 01 – Project Initiation](#phase-01--project-initiation-and-overview)
      - [Document 01 – Project Overview](./Phase_01_Project_Overview/Project_Overview.pdf)
    - [Phase 02 – Business Discovery](#phase-02--business-discovery-and-stakeholder-analysis)
-     - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/02_Business_Discovery_and_Stakeholder_Analysis.pdf)
+     - [Document 02 – Business Discovery](./Phase_02_Business_Discovery_and_Stakeholder_Analysis.pdf)
      - [Document 03 – Stakeholder Register and RACI](./Phase_02_Business_Discovery_and_Stakeholder_Analysis/03_Stakeholder_Register_and_RACI_Matrix.pdf)
    - [Phase 03 – Requirements Definition](#phase-03--requirements-definition)
      - [Document 04 – BRD](./Phase_03_Requirements_Definition/04_Business_Requirements_Document.pdf)
