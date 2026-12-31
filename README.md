@@ -27,7 +27,7 @@
    - [Phase 03 – Requirements Definition](#phase-03--requirements-definition)
      - [Document 04 – BRD](./Phase_03_Requirements_Definition/Business%20Requirements%20Document%20(BRD).pdf)
      - [Document 05 – FRD](./Phase_03_Requirements_Definition/Functional%20Requirements%20Document%20(FRD).pdf)
-   - [Phase 04 – Process Modelling]
+   - Phase 04 – Process Modelling
      - [Document 06 – Buyer Process Modelling](./Phase_04_Process_Modelling_and_Agile_Delivery/Buyer%20Live%20Auction%20Process%20Modelling.pdf)
      - [Document 07 – Seller Process Modelling](./04_Process_Modelling_and_Agile_Delivery/Seller%20Auction%20Management%20Process%20Modelling.pdf)
      - [Document 08 – Agile Delivery](./04_Process_Modelling_and_Agile_Delivery/Agile%20Delivery%20Approach.pdf)
